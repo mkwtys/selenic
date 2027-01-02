@@ -66,6 +66,23 @@ createLicenseHeader({
 //  */
 ```
 
+## CLI
+
+Generate a license header from the current project's `package.json` and installed `node_modules`:
+
+```sh
+npx selenic
+```
+
+Options:
+
+- `--cwd <dir>` - Project directory containing `package.json` (default: current directory)
+- `-o, --out <file>` - Write output to a file instead of stdout
+- `--dev` - Include `devDependencies` from the root `package.json`
+- `--no-main` - Omit the root package from the license header
+- `-h, --help` - Show help
+- `-v, --version` - Show version number
+
 ## Related
 
 - [@selenic/webpack-plugin](https://github.com/mkwtys/selenic-webpack-plugin) - webpack plugin for selenic
